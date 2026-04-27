@@ -1,0 +1,8 @@
+/root/workspace/mnt/socket_test_serve/build/CMakeFiles/rebuild_cache.dir
+/root/workspace/mnt/socket_test_serve/build/CMakeFiles/edit_cache.dir
+/root/workspace/mnt/socket_test_serve/build/library/detect/CMakeFiles/rebuild_cache.dir
+/root/workspace/mnt/socket_test_serve/build/library/detect/CMakeFiles/edit_cache.dir
+/root/workspace/mnt/socket_test_serve/build/library/detect/CMakeFiles/detect.dir
+/root/workspace/mnt/socket_test_serve/build/app/detect_test/CMakeFiles/rebuild_cache.dir
+/root/workspace/mnt/socket_test_serve/build/app/detect_test/CMakeFiles/edit_cache.dir
+/root/workspace/mnt/socket_test_serve/build/app/detect_test/CMakeFiles/detect_test.dir

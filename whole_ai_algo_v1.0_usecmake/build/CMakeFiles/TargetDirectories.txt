@@ -1,0 +1,8 @@
+/root/workspace/mnt/whole_ai_algo_v1.0_usecmake/build/CMakeFiles/rebuild_cache.dir
+/root/workspace/mnt/whole_ai_algo_v1.0_usecmake/build/CMakeFiles/edit_cache.dir
+/root/workspace/mnt/whole_ai_algo_v1.0_usecmake/build/library/detect/CMakeFiles/rebuild_cache.dir
+/root/workspace/mnt/whole_ai_algo_v1.0_usecmake/build/library/detect/CMakeFiles/edit_cache.dir
+/root/workspace/mnt/whole_ai_algo_v1.0_usecmake/build/library/detect/CMakeFiles/detect.dir
+/root/workspace/mnt/whole_ai_algo_v1.0_usecmake/build/app/detect_test/CMakeFiles/rebuild_cache.dir
+/root/workspace/mnt/whole_ai_algo_v1.0_usecmake/build/app/detect_test/CMakeFiles/edit_cache.dir
+/root/workspace/mnt/whole_ai_algo_v1.0_usecmake/build/app/detect_test/CMakeFiles/detect_test.dir
